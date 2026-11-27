@@ -1,0 +1,49 @@
+PIT эхлэлийн хэмжилт — амьд үлдсэн 46 мутант (63-аас)
+Мөр | Мутатор | Тайлбар
+----------------------------------------------------------------------
+ 20 | ConditionalsBoundaryMutator | changed conditional boundary
+ 20 | ConditionalsBoundaryMutator | changed conditional boundary
+ 23 | ConditionalsBoundaryMutator | changed conditional boundary
+ 23 | EmptyObjectReturnValsMutator | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+ 23 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 23 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 24 | ConditionalsBoundaryMutator | changed conditional boundary
+ 24 | EmptyObjectReturnValsMutator | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+ 24 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 24 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 25 | ConditionalsBoundaryMutator | changed conditional boundary
+ 25 | EmptyObjectReturnValsMutator | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+ 25 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 25 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 26 | ConditionalsBoundaryMutator | changed conditional boundary
+ 26 | EmptyObjectReturnValsMutator | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+ 26 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 26 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 27 | EmptyObjectReturnValsMutator | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+ 36 | SwitchMutator | Changed switch default to be first case
+ 38 | MathMutator | Replaced double addition with subtraction
+ 40 | MathMutator | Replaced double addition with subtraction
+ 44 | PrimitiveReturnsMutator | replaced double return with 0.0d for mn/edu/must/sqat/ScholarshipCalculator::gpa
+ 48 | ConditionalsBoundaryMutator | changed conditional boundary
+ 48 | ConditionalsBoundaryMutator | changed conditional boundary
+ 48 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 51 | RemoveConditionalMutator_EQUAL_ELSE | removed conditional - replaced equality check with false
+ 51 | RemoveConditionalMutator_EQUAL_IF | removed conditional - replaced equality check with true
+ 52 | ConditionalsBoundaryMutator | changed conditional boundary
+ 52 | ConditionalsBoundaryMutator | changed conditional boundary
+ 52 | PrimitiveReturnsMutator | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+ 52 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 52 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 52 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 52 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 53 | ConditionalsBoundaryMutator | changed conditional boundary
+ 53 | ConditionalsBoundaryMutator | changed conditional boundary
+ 53 | PrimitiveReturnsMutator | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+ 53 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 53 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 53 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 53 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
+ 54 | ConditionalsBoundaryMutator | changed conditional boundary
+ 54 | PrimitiveReturnsMutator | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+ 54 | RemoveConditionalMutator_ORDER_ELSE | removed conditional - replaced comparison check with false
+ 54 | RemoveConditionalMutator_ORDER_IF | removed conditional - replaced comparison check with true
