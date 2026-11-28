@@ -66,4 +66,50 @@ class ScholarshipCalculatorTest {
         assertThrows(IllegalArgumentException.class, () -> calc.scholarship(4.1, 10, false));
         assertThrows(IllegalArgumentException.class, () -> calc.scholarship(3.0, -1, false));
     }
+
+    // ================= B2: зааг утгын тестүүд =================
+
+    // letterGrade-ийн бүх заагийг яг шалгаж boundary мутантуудыг унагана
+    @Test
+    void letterGrade_boundaries() {
+        assertEquals("A", calc.letterGrade(100));   // дээд хязгаар
+        assertEquals("A", calc.letterGrade(90));    // 90 -> A
+        assertEquals("B", calc.letterGrade(89.99)); // 89.99 -> B
+        assertEquals("B", calc.letterGrade(80));    // 80 -> B
+        assertEquals("C", calc.letterGrade(79.99)); // 79.99 -> C
+        assertEquals("C", calc.letterGrade(70));    // 70 -> C
+        assertEquals("D", calc.letterGrade(69.99)); // 69.99 -> D
+        assertEquals("D", calc.letterGrade(60));    // 60 -> D
+        assertEquals("F", calc.letterGrade(59.99)); // 59.99 -> F
+        assertEquals("F", calc.letterGrade(0));     // доод хязгаар
+    }
+
+    // gpa switch-ийн бүх үсгэн дүнг яг голчоор шалгана (switch default мутант г.м.)
+    @Test
+    void gpa_eachLetterGrade() {
+        assertEquals(4.0, calc.gpa(new double[]{95}), 1e-9); // A
+        assertEquals(3.0, calc.gpa(new double[]{85}), 1e-9); // B
+        assertEquals(2.0, calc.gpa(new double[]{75}), 1e-9); // C
+        assertEquals(1.0, calc.gpa(new double[]{65}), 1e-9); // D
+        assertEquals(0.0, calc.gpa(new double[]{30}), 1e-9); // F
+    }
+
+    // scholarship-ийн зааг ба оролтын хязгаар
+    @Test
+    void scholarship_boundaries() {
+        assertEquals(100, calc.scholarship(3.8, 15, false)); // яг зааг -> 100
+        assertEquals(70,  calc.scholarship(3.4, 12, false)); // яг зааг -> 70
+        assertEquals(50,  calc.scholarship(3.0, 0, false));  // яг зааг -> 50
+        assertEquals(0,   calc.scholarship(0.0, 0, false));  // gpa=0, credits=0 (доод хязгаар)
+        assertEquals(50,  calc.scholarship(4.0, 0, false));  // gpa=4 (дээд хязгаар)
+    }
+
+    // нөхцөлийн removed-conditional мутантуудыг унагах хосолсон оролтууд
+    @Test
+    void scholarship_conditionCombos() {
+        assertEquals(70, calc.scholarship(3.5, 15, false)); // gpa<3.8 ч credits>=15 -> 100 болохгүй
+        assertEquals(50, calc.scholarship(3.9, 10, false)); // gpa>=3.8 ч credits<15 -> 100 болохгүй
+        assertEquals(50, calc.scholarship(3.0, 12, false)); // gpa<3.4 -> 70 болохгүй
+        assertEquals(50, calc.scholarship(3.5, 5, false));  // credits<12 -> 70 болохгүй
+    }
 }
